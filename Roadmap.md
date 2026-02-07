@@ -1,2 +1,3 @@
-1. Music Selection
-2. 
+1. Background Image Refine
+2. Music Selection / Upload
+3. 
